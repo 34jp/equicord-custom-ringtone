@@ -23,6 +23,5 @@ Fully restart Discord, then enable CustomRingtone in the plugin settings.
 ## Notes
 
 This is not an official Equicord plugin, so don't ask for help with it in Equicord's support channel.
-Built with AI assistance (Claude).
 
 License: GPL-3.0-or-later
